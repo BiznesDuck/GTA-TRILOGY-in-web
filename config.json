@@ -1,0 +1,40 @@
+{
+  "browser": "auto",
+  "browser_path": "",
+  "fullscreen": true,
+  "profiles_dir": "profiles",
+  "backups_dir": "backups",
+  "last_selected": "gtasa",
+  "games": {
+    "gta3": {
+      "title": "Grand Theft Auto III",
+      "short_title": "GTA III",
+      "subtitle": "Liberty City • 2001",
+      "url": "",
+      "note": "Wklej swój link URL w zakładce Linki URL, aby uruchomić grę.",
+      "year": 2001,
+      "last_played": null,
+      "play_count": 0
+    },
+    "gtavc": {
+      "title": "Grand Theft Auto: Vice City",
+      "short_title": "GTA: Vice City",
+      "subtitle": "Vice City • 2002",
+      "url": "",
+      "note": "Projekt przeglądarkowej wersji Vice City może nie wyjść — jak wyjdzie, dam update!",
+      "year": 2002,
+      "last_played": null,
+      "play_count": 0
+    },
+    "gtasa": {
+      "title": "Grand Theft Auto: San Andreas",
+      "short_title": "GTA: San Andreas",
+      "subtitle": "San Andreas • 2004",
+      "url": "",
+      "note": "Wklej swój link URL w zakładce Linki URL, aby uruchomić grę.",
+      "year": 2004,
+      "last_played": null,
+      "play_count": 0
+    }
+  }
+}
